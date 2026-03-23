@@ -10,13 +10,14 @@ Backend API для платформы публикации коротких но
 Проект создан как pet-project для практики разработки REST API на Spring Boot.
 
 🚀 Технологии<br>
-Java 24<br>
+Java 21<br>
 Spring Boot 3.3.5<br>
 Spring Security<br>
 JWT (JJWT / JwtParserBuilder)<br>
 Hibernate + JPA<br>
 PostgreSQL<br>
 Liquibase<br>
+H2 <br>
 Docker<br>
 Swagger / OpenAPI<br>
 Gradle<br>
@@ -76,7 +77,7 @@ FileController<br>
 получение файлов<br>
 
 🗄 База данных<br>
-Используется PostgreSQL.<br>
+Используется PostgreSQL + H2.<br>
 Миграции выполняются через Liquibase.<br>
 
 resources/db.changelog<br>

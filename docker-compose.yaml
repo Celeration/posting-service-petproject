@@ -5,7 +5,7 @@ services:
       dockerfile: Dockerfile
     restart: no
     ports:
-      - "8080:8080"
+      - "8083:8080"
     networks:
       - same_net
     environment:
